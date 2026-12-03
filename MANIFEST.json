@@ -11,8 +11,8 @@
   },
   {
     "path": "THIRD_PARTY.md",
-    "sha256": "259195e02b45c0c3395479dcdeefa1201057a639aae39c978e7b123de42fb3cc",
-    "bytes": 838
+    "sha256": "e85810a40b63eaab62662087d31add1df34af2f56ae9d7a900c4c7dc88468f1c",
+    "bytes": 808
   },
   {
     "path": "configs/step-100000.recorded.json",
@@ -46,13 +46,13 @@
   },
   {
     "path": "docs/comparison.md",
-    "sha256": "a1223560ea1a6b2af8309146a3ade92213f6c09d129dab7e3fa7a8b009b9d436",
-    "bytes": 1255
+    "sha256": "5fa98af26430b9411f4d70febbc584f826c40066189f9b05199d51266227d240",
+    "bytes": 1228
   },
   {
     "path": "docs/evidence.md",
-    "sha256": "e0490c05b904e516a69380f29c471142867c525db103cb6b50442fa9b737e80b",
-    "bytes": 1217
+    "sha256": "a5710fea9d83a079c4a08452e52bf3da89311665812421333843cbfde6140cc5",
+    "bytes": 1193
   },
   {
     "path": "docs/next_steps.md",
@@ -61,8 +61,8 @@
   },
   {
     "path": "docs/reproduction.md",
-    "sha256": "693434be11cb6bd5f7c634b76dfc7d32c3d399e1e71cacd3cd171b043f1d0336",
-    "bytes": 3338
+    "sha256": "41310c1f0bdc379899be98e6b4c81595f21c9810c2ce208400ef89d54dddb331",
+    "bytes": 3323
   },
   {
     "path": "evaluation/check_records.py",
@@ -106,8 +106,8 @@
   },
   {
     "path": "media/README.md",
-    "sha256": "624d2cb788056185c86cf8aece0a32e551c0a14e5ae1cfca3fac95ad14e9b680",
-    "bytes": 442
+    "sha256": "ffc2d9f22d41359b0e3af892eb114bc24f9453168f8b49bfdc186fceec275330",
+    "bytes": 439
   },
   {
     "path": "media/so101-demo.jpg",
