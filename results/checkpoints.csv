@@ -1,0 +1,6 @@
+checkpoint_step,configured_total_steps,batch_size,seed,model_file_seen_during_audit,model_included,success_rate
+20000,100000,8,1000,True,False,unknown
+40000,100000,8,1000,True,False,unknown
+60000,100000,8,1000,True,False,unknown
+80000,100000,8,1000,True,False,unknown
+100000,100000,8,1000,True,False,unknown

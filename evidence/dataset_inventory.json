@@ -1,0 +1,34 @@
+[
+  {
+    "dataset": "dart-eraser-placement",
+    "codebase_version": "v3.0",
+    "robot_type": "so101_follower",
+    "total_episodes": 35,
+    "total_frames": 14636,
+    "fps": 30
+  },
+  {
+    "dataset": "dart-eraser-placement-v0",
+    "codebase_version": "v3.0",
+    "robot_type": "so101_follower",
+    "total_episodes": 16,
+    "total_frames": 13657,
+    "fps": 30
+  },
+  {
+    "dataset": "single-red-dart-to-bullseye",
+    "codebase_version": "v3.0",
+    "robot_type": "so101_follower",
+    "total_episodes": 5,
+    "total_frames": 4204,
+    "fps": 30
+  },
+  {
+    "dataset": "eval_act_dart-eraser-placement",
+    "codebase_version": "v3.0",
+    "robot_type": "so101_follower",
+    "total_episodes": 14,
+    "total_frames": 11426,
+    "fps": 30
+  }
+]
